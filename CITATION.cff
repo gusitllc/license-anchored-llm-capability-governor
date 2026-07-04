@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "License-Anchored LLM Capability Governor with Ordinal Down-Only Route Clamp and Tri-Plane Enforcement"
+abstract: >-
+  This defensive publication discloses a License-Anchored LLM Capability Governor: a mechanism that resolves, for every persona or user, exactly one entitlement lever (a license tier) into a concrete model through a strict resolution precedence and an ordinal capability ladder, then enforces that resolution across three planes. Resolution follows override, then a role-exception regex, then a license-to-tier map, then a legacy role map, then a default; the result is clamped to a seat capability ceiling where an unknown override id fails closed to the ceiling rather than being trusted. Enforcement is asymmetric ordinal substitution: the inference route guard rewrites an over-capable request down to the license ceiling, passes requests at or below it through unchanged, and never upgrades. The same resolution is injected into agent workstation secrets (model plus per-tier thinking and output budgets) and written to background workers, while a drift auditor reconciles stored state against policy. The purpose is to establish dated, enabling public prior art barring patents over the mechanism. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - LLM model governance
+  - capability entitlement
+  - ordinal down-only clamp
+  - fail-closed model resolution
+  - license-tier routing
+  - multi-plane policy enforcement
+  - agent workstation provisioning
+  - model drift audit
+repository-code: "https://github.com/gusitllc/license-anchored-llm-capability-governor"

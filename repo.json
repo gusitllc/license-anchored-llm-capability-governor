@@ -1,0 +1,14 @@
+{
+  "name": "license-anchored-llm-capability-governor",
+  "description": "A defensive publication: one entitlement lever governs which LLM every principal may invoke, via ordinal capability substitution that rewrites-down, passes-through at-or-below, and fails-closed on unknown ids — enforced identically across the inferen",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "llm-governance",
+    "model-routing",
+    "access-control",
+    "agpl"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

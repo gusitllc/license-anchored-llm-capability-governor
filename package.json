@@ -1,0 +1,27 @@
+{
+  "name": "license-anchored-llm-capability-governor",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A defensive publication: one entitlement lever governs which LLM every principal may invoke, via ordinal capability substitution that rewrites-down, passes-through at-or-below, and fails-closed on unknown ids — enforced identically across the inference",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/license-anchored-llm-capability-governor",
+  "keywords": [
+    "LLM model governance",
+    "capability entitlement",
+    "ordinal down-only clamp",
+    "fail-closed model resolution",
+    "license-tier routing",
+    "multi-plane policy enforcement",
+    "agent workstation provisioning",
+    "model drift audit"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
